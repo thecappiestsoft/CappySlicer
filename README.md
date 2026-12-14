@@ -1,5 +1,7 @@
 # CappySlicer 1.1
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappySlicer na CappySoft.pl](https://cappysoft.pl/2026/11/29/cappyslicer/)
+
 © 2026 CappySoft.pl
 
 **PL** · Edukacyjny slicer do druku 3D FDM – zamienia modele STL/OBJ w G-code. Działa w przeglądarce oraz jako aplikacja na Windows, macOS i Linux. Interfejs po polsku i angielsku (przełącznik PL/EN w górnym pasku).

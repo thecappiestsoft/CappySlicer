@@ -893,8 +893,8 @@
   $("lDn").onclick = () => { $("layer").value = +$("layer").value - 1; updateLayer(); };
   document.querySelectorAll("[data-view]").forEach(b => b.onclick = () => setView(b.dataset.view));
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { $("picker").hidden = true; $("drawer").hidden = true; } /* także z pola wyszukiwania */
     if (e.target.matches("input, textarea, select")) return;
-    if (e.key === "Escape") { $("picker").hidden = true; $("drawer").hidden = true; }
     if (mode === "prev" && (e.key === "ArrowUp" || e.key === "ArrowDown")) { e.preventDefault(); $("layer").value = +$("layer").value + (e.key === "ArrowUp" ? 1 : -1); updateLayer(); }
     if (mode === "prep" && (e.key === "Delete" || e.key === "Backspace") && selected) removeSel();
   });

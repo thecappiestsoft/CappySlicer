@@ -15,11 +15,13 @@ Błędy WCAG w axe przed i po poprawkach: 815 → 1. Liczone łącznie na 36 ekr
 - [x] Sprawdzone okno ma nazwę, przejmuje fokus, zamyka się klawiszem Esc, oddaje fokus przyciskowi (2.4.3, 4.1.2)
 - [x] Pola położenia i obrotu mają nazwy, kod G da się przewijać klawiaturą
 - [x] Wskazówki i podpisy mają czytelny kontrast w obu wyglądach
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 8 ekranów. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
+- [x] Okna: Esc zamyka sprawdzone okno (2.1.2)
+- [x] Esc zamyka wybór filamentu także wtedy, gdy kursor jest w wyszukiwarce
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy i jedno okno.
 
 ## Znane ograniczenia
 

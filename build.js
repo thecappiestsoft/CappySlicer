@@ -24,10 +24,10 @@ const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link 
   '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">';
 const inline = (code) => "<script>\n" + code.replace(/<\/script/gi, "<\\/script") + "\n</script>";
 
-const head = `<title>CappySlicer</title>\n<link rel="icon" href="${iconUri}">\n${fonts}\n<style>\n${R("src/app.css")}\n</style>`;
+const head = `<title>CappySlicer</title>\n<meta name="cappy-a11y" content="v1">\n<link rel="icon" href="${iconUri}">\n${fonts}\n<style>\n${R("src/app.css")}\n${R("src/cappy-a11y.css")}\n</style>`;
 const libs = cdn ? VENDOR.map(([, url]) => `<script src="${url}"></script>`).join("\n")
                  : VENDOR.map(([f]) => inline(R("vendor/" + f))).join("\n");
-const app = [inline(`window.CAPPY_ICON = "${iconUri}";`), inline(R("src/data.js")), inline(R("src/i18n.js")), inline(R("src/engine.js")), inline(R("src/app.js"))].join("\n");
+const app = [inline(`window.CAPPY_ICON = "${iconUri}";`), inline(R("src/data.js")), inline(R("src/i18n.js")), inline(R("src/engine.js")), inline(R("src/app.js")), inline(R("src/cappy-a11y.js"))].join("\n");
 const body = R("src/body.html");
 
 if (cdn) {

@@ -75,3 +75,7 @@ Only **Node.js 18+** is required. The scripts install dependencies themselves an
 - Czas wydruku jest szacunkowy. / Print time is an estimate.
 
 Licencja / License: MIT. Biblioteki / Libraries: Three.js (MIT), Clipper (Boost Software License), Electron (MIT).
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).

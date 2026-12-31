@@ -10,7 +10,7 @@ const path = require("path");
       dir: ".", name: "CappySlicer", executableName: platform === "linux" ? "cappyslicer" : "CappySlicer",
       platform, arch, electronVersion: "33.2.1", out: "release", overwrite: true, icon, asar: true, prune: false,
       appBundleId: "pl.infotech.cappyslicer", appCategoryType: "public.app-category.graphics-design",
-      appCopyright: "© 2026 CappySoft.pl", appVersion: "1.1.0",
+      appCopyright: "© 2026 CappySoft.pl", appVersion: require("../package.json").version,
       win32metadata: {CompanyName: "CappySoft", ProductName: "CappySlicer", FileDescription: "CappySlicer – 3D printing slicer", LegalCopyright: "© 2026 CappySoft.pl"},
       ignore: [/^\/(src|vendor|dist|tests|tools|release|node_modules|build\.js|README\.md)(\/|$)/, /^\/assets\/icon\.(ico|icns)$/, /^\/assets\/icon-\d+\.png$/]
     });

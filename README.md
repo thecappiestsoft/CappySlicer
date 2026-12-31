@@ -51,6 +51,16 @@ npm test             # 13 testów silnika / 13 engine tests
 node build.js        # dist/web/CappySlicer.html – wersja offline / offline web version
 ```
 
+## Budowanie automatyczne (GitHub Actions)
+
+Wersje na Windows, macOS i Linux buduje GitHub ([`.github/workflows/build.yml`](.github/workflows/build.yml)), nie trzeba robić tego ręcznie.
+
+1. Podnieś wersję w `package.json` i scal zmianę do `main`.
+2. Dodaj tag z tym samym numerem, np. `git tag vX.Y.Z` i `git push origin vX.Y.Z`.
+3. Gotowe paczki pojawią się w szkicu wydania w zakładce *Releases*. Sprawdź je i kliknij *Publish release*.
+
+Budowanie bez wydania: zakładka *Actions* → *Budowanie aplikacji* → *Run workflow*. Skrypty opisane poniżej nadal działają lokalnie.
+
 ## Skrypty budowania / Build scripts
 
 Wymagany jest tylko **Node.js 18+** (https://nodejs.org). Skrypty same instalują zależności i zapisują wynik w folderze `release/`.

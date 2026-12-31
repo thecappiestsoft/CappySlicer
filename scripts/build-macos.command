@@ -39,7 +39,7 @@ node build.js
 for ARCH in $ARCHS; do
   OUTDIR="release/.mac-$ARCH"
   rm -rf "$OUTDIR"
-  info "[3/4] Budowanie aplikacji dla $ARCH…"
+  info "[3/4] Budowanie aplikacji dla ${ARCH}…"
   CSC_IDENTITY_AUTO_DISCOVERY=false npx electron-builder --mac dir --"$ARCH" -c.directories.output="$OUTDIR"
   APP=$(find "$OUTDIR" -maxdepth 2 -name "CappySlicer.app" -type d | head -n 1)
   [ -n "$APP" ] || fail "Nie znaleziono zbudowanej aplikacji w $OUTDIR."
